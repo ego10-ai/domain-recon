@@ -1,5 +1,0 @@
-what i need or what i am going to build i guess
-
--- konsa framework (i need to use ) lets go with next.js for now. () done this 
--- DNS use (client side )
--- can i maintaining a backend server in vercel 
