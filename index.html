@@ -4,8 +4,63 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Domain Recon</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<header>
+        <div class="brand">D O M A I N . R E C O N</div>
+        <div class="nav-links">
+            <span class="nav-link active" data-tab="surface-engine">SURFACE ENGINE</span>
+            <span class="nav-link" data-tab="documentation">DOCUMENTATION</span>
+            <span class="nav-link" data-tab="terminal">TERMINAL</span>
+        </div>
+    </header>
 
-</body>
+    <main>
+        <section id="surface-engine" class="tab-content active">
+            <div class="status-badge">ESTABLISHING CONNECTION // ACTIVE RECONNAISSANCE</div>
+            
+            <h1>Target<br><span class="muted-text">Acquisition.</span></h1>
+            <p class="subtitle">Enter a domain name to begin reconnaissance.</p>
+
+            <div class="action-area">
+                <input type="text" id="domain-input" placeholder="Enter target domain (e.g., hackerone.com)" autocomplete="off">
+                <button id="start-button">Initialize Scan &rarr;</button>
+            </div>
+
+            <div class="termnial-output" id="outputBox">
+                Waiting for execution...
+            </div>
+        </section>
+
+        <section id="documentation" class="tab-content">
+            <div class="doc-container">
+                <h2>Protocol Documentation</h2>
+                <p>DOMAIN.RECON is a high-fidelity intelligence engine designed to extract exposed external infrastructure parameters.</p>
+                <br>
+                <h3>Current Capabilities:</h3>
+                <ul>
+                    <li><strong>A / AAAA Records:</strong> Resolves IPv4 and IPv6 target addresses.</li>
+                    <li><strong>MX Records:</strong> Identifies mail exchange infrastructure and routing.</li>
+                    <li><strong>TXT Records:</strong> Extracts verification strings, SPF, and DMARC configurations.</li>
+                    <li><strong>NS Records:</strong> Maps authoritative nameserver delegation.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="terminal" class="tab-content">
+            <div class="termnial-output full-console">
+                root@domain-recon:~# connection established.
+                <br>root@domain-recon:~# awaiting manual override or scheduled scan data...
+                <br>root@domain-recon:~# _
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        DOMAIN RECON PROTOCOL 
+    </footer>
+
+    <script src="app.js"></script>
 </html>
+
+
